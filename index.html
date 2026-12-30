@@ -3,605 +3,159 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Panduan Member TRENDI V2</title>
-  <meta name="description" content="Cara memakai TRENDI V2 untuk member: daftar, belanja, pesan, lacak pesanan, dan pakai poin. Lengkap dengan gambar.">
-  <meta name="theme-color" content="#1b5fd6">
+  <title>Cara belanja di TRENDI V2</title>
+  <meta name="description" content="Panduan singkat belanja di TRENDI V2, dari membuat akun sampai barang tiba.">
+  <meta name="theme-color" content="#c8071c">
   <link rel="icon" href="img/logo.png">
   <link rel="apple-touch-icon" href="img/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-  <a class="skip" href="#isi">Lewati ke isi</a>
+  <a class="skip" href="#akun">Lewati ke panduan</a>
   <header class="top"><div class="wrap">
-    <a class="brand" href="#beranda"><img src="img/logo.png" width="34" height="34" alt=""><span>Panduan Member</span></a>
-    <a class="plain" href="#semua">Semua panduan</a>
-    <a class="open-app" href="https://www.trendi.co.id/member">Buka aplikasi</a>
+    <a class="brand" href="#awal"><img src="img/logo.png" width="36" height="36" alt="">TRENDI V2</a>
+    <nav aria-label="Langkah"><a href="#akun">Buat akun</a><a href="#pilih">Pilih barang</a><a href="#pesan">Buat pesanan</a><a href="#bayar">Bayar &amp; lacak</a></nav>
+    <a class="btn small" href="https://www.trendi.co.id/member">Buka aplikasi</a>
   </div></header>
-  <main id="isi">
-    <div class="home" id="beranda">
-      <section class="hero"><div class="wrap">
-        <div class="hero-text">
-          <h1>Ada yang bisa kami bantu?</h1>
-          <p>Panduan bergambar untuk belanja di TRENDI V2.</p>
-          <div class="search">
-            <label for="cari">Cari panduan</label>
-            <input type="search" id="cari" placeholder="Contoh: kupon, alamat, poin" autocomplete="off">
-            <div id="hasil" role="status" hidden></div>
-          </div>
-        </div>
-        <div class="phone"><img src="img/home.webp" width="800" height="1713" alt="Halaman Home aplikasi TRENDI V2"></div>
-      </div></section>
-      <section class="wrap quick" aria-label="Paling sering dicari">
-        <ul>
-          <li><a href="#daftar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2M19 8v6M22 11h-6"/></svg>Daftar akun</a></li>
-          <li><a href="#cari-produk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 7H5.1"/></svg>Mulai belanja</a></li>
-          <li><a href="#pesanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.7a1 1 0 0 0-.2-.6l-3.5-4.3a1 1 0 0 0-.8-.4H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>Lacak pesanan</a></li>
-          <li><a href="#poin"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M18.1 10.4A6 6 0 1 1 10.3 18M7 6h1v4"/></svg>Pakai poin</a></li>
-          <li><a href="#alamat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Tambah alamat</a></li>
-          <li><a href="#lupa-password"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Lupa password</a></li>
-        </ul>
-      </section>
-      <section class="wrap flow">
-        <h2>Cara memesan</h2>
+  <main>
+    <section class="hero" id="awal"><div class="wrap">
+      <div class="hero-text">
+        <h1>Cara belanja di TRENDI V2</h1>
+        <p>Empat langkah, dari membuat akun sampai barang tiba di toko Anda.</p>
+        <div class="cta"><a class="btn light" href="#akun">Mulai dari awal</a><a class="btn ghost" href="#pilih">Saya sudah punya akun</a></div>
+      </div>
+      <div class="hero-phones" aria-hidden="true"><div class="phone back"><img src="img/detail-produk.webp" width="800" height="1713" alt=""></div><div class="phone front"><img src="img/home.webp" width="800" height="1713" alt=""></div></div>
+    </div></section>
+    <section class="chapter wrap" id="akun">
+      <div class="words">
+        <header><h2><b>1</b>Buat akun</h2><p>Cukup sekali. Pengisiannya sekitar 10 menit.</p></header>
         <ol>
-          <li><a href="#cari-produk">Cari produk</a><p>Pakai kolom cari atau pilih kategori.</p></li>
-          <li><a href="#detail-produk">Masukkan ke keranjang</a><p>Pilih varian dan jumlahnya.</p></li>
-          <li><a href="#buat-pesanan">Buat pesanan</a><p>Periksa alamat dan total, lalu pesan.</p></li>
-          <li><a href="#pesanan">Bayar</a><p>Tunggu pesanan dicek admin dulu.</p></li>
-          <li><a href="#pesanan">Tunggu barang tiba</a><p>Pantau statusnya di menu Pesanan.</p></li>
+          <li class="step on">
+            <h3>Siapkan berkasnya</h3>
+            <p>Email aktif, foto KTP, dan NPWP bila ada. Daftarlah saat Anda di toko, karena tokonya perlu difoto.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/daftar.webp" width="800" height="1713" alt="Daftar berkas yang perlu disiapkan" loading="lazy" style="top:-36.67%"><i class="spot" style="left:5.87%;top:26.67%;width:88.51%;height:46.67%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Isi data Anda</h3>
+            <p>Buka <a href="https://www.trendi.co.id/daftar">halaman daftar</a>. Kode verifikasi dikirim ke email yang Anda tulis.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/daftar.webp" width="800" height="1713" alt="Formulir pendaftaran" loading="lazy" style="top:-144.00%"><i class="spot" style="left:5.87%;top:18.67%;width:88.51%;height:62.67%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Masuk</h3>
+            <p>Setelah akun disetujui tim Fantech, masuk dengan email dan password tadi.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/masuk.webp" width="800" height="1713" alt="Halaman masuk" loading="lazy" style="top:-119.67%"><i class="spot" style="left:5.38%;top:3.00%;width:89.73%;height:94.00%"></i></figure>
+          </li>
         </ol>
-      </section>
-      <section class="wrap all" id="semua">
-        <h2>Semua panduan</h2>
-        <div class="groups">
-          <div><h3>Mulai</h3><ul>
-            <li><a href="#daftar">Daftar akun member</a></li>
-            <li><a href="#masuk">Masuk ke akun</a></li>
-            <li><a href="#lupa-password">Lupa password</a></li>
-            <li><a href="#home">Kenali halaman Home</a></li>
-          </ul></div>
-          <div><h3>Belanja</h3><ul>
-            <li><a href="#cari-produk">Cari produk</a></li>
-            <li><a href="#filter">Filter dan urutkan</a></li>
-            <li><a href="#detail-produk">Lihat detail produk</a></li>
-            <li><a href="#wishlist">Simpan ke Wishlist</a></li>
-          </ul></div>
-          <div><h3>Pesan</h3><ul>
-            <li><a href="#keranjang">Periksa keranjang</a></li>
-            <li><a href="#buat-pesanan">Buat pesanan</a></li>
-            <li><a href="#pesanan">Pantau pesanan</a></li>
-          </ul></div>
-          <div><h3>Akun</h3><ul>
-            <li><a href="#profil">Profil dan grade</a></li>
-            <li><a href="#poin">Pakai poin</a></li>
-            <li><a href="#edit-profil">Edit profil</a></li>
-            <li><a href="#alamat">Tambah alamat kirim</a></li>
-            <li><a href="#lokasi-toko">Ubah lokasi toko</a></li>
-            <li><a href="#ulasan">Beri ulasan</a></li>
-            <li><a href="#laporan">Laporan belanja</a></li>
-            <li><a href="#ubah-password">Ubah password</a></li>
-            <li><a href="#notifikasi">Notifikasi</a></li>
-          </ul></div>
-        </div>
-      </section>
-      <section class="wrap faq" id="tanya-jawab">
-        <h2>Tanya jawab</h2>
-        <div>
-        <details><summary>Kenapa saya belum bisa masuk setelah mendaftar?</summary><p>Akun aktif setelah disetujui tim Fantech. Kalau sudah disetujui tapi tetap gagal, coba <a href="#lupa-password">Lupa password</a>.</p></details>
-        <details><summary>Kapan saya harus membayar?</summary><p>Untuk CBD · Transfer, bayar setelah pesanan dicek admin. Barang dikirim setelah pembayaran diverifikasi.</p></details>
-        <details><summary>Apa itu HET?</summary><p>HET adalah harga eceran. Harga untuk toko Anda tertulis di atasnya.</p></details>
-        <details><summary>Kenapa poin saya belum masuk?</summary><p>Poin masuk setelah pesanan selesai dan lunas.</p></details>
-        <details><summary>Apa bedanya Alamat saya dan Lokasi toko?</summary><p><a href="#alamat">Alamat saya</a> adalah tujuan pengiriman pesanan. <a href="#lokasi-toko">Lokasi toko</a> adalah titik resmi toko Anda.</p></details>
-        <details><summary>Bagaimana cara mengubah data toko?</summary><p>Hubungi sales Anda. Namanya tertulis di halaman Profil.</p></details>
-        </div>
-      </section>
-    </div>
-    <div class="wrap topics">
-    <article class="topic" id="daftar">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Daftar akun member</h2>
-      <p class="use">Untuk toko yang belum punya akun. Pengisiannya sekitar 10 menit, lalu datanya ditinjau tim Fantech.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Siapkan berkasnya dulu.</strong> Email aktif, foto KTP pemilik atau penanggung jawab, NPWP bila ada, dan HP berkamera. Daftarlah saat Anda berada di toko.</li>
-              <li data-n="2"><strong>Ada enam langkah.</strong> Akun dan verifikasi email, syarat dan ketentuan, data usaha, dokumen, foto toko, lalu kirim.</li>
-              <li data-n="3"><strong>Isi data akun.</strong> Nama sesuai KTP, nomor WhatsApp, dan email. Kode verifikasi dikirim ke email ini.</li>
-              <li data-n="4"><strong>Buat password.</strong> Minimal 8 karakter, berisi huruf dan angka.</li>
-            </ol>
-            <p class="note">Akun baru bisa dipakai setelah disetujui tim Fantech.</p>
-        </div>
-          <div class="shot">
-            <img src="img/daftar.webp" width="800" height="1613" alt="Halaman pendaftaran dealer TRENDI V2" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:24.6%" aria-label="Nomor 1: Siapkan berkasnya dulu">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:42.9%" aria-label="Nomor 2: Ada enam langkah">2</button>
-            <button type="button" class="pin" data-n="3" style="left:100.0%;top:71.4%" aria-label="Nomor 3: Isi data akun">3</button>
-            <button type="button" class="pin" data-n="4" style="left:100.0%;top:86.9%" aria-label="Nomor 4: Buat password">4</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
       </div>
-      <nav class="pager" aria-label="Panduan lain"><span></span><a class="next" href="#masuk"><span>Berikutnya</span>Masuk</a></nav>
-    </article>
-    <article class="topic" id="masuk">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Masuk ke akun</h2>
-      <p class="use">Buka <a href="https://www.trendi.co.id/login">trendi.co.id/login</a> dari browser HP atau komputer.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Email.</strong> Tulis email yang dipakai saat mendaftar.</li>
-              <li data-n="2"><strong>Password.</strong> Tekan ikon mata kalau ingin melihat password yang Anda ketik.</li>
-              <li data-n="3"><strong>Verifikasi keamanan.</strong> Tunggu sampai selesai. Kalau muncul kotak centang, centang kotaknya.</li>
-              <li data-n="4"><strong>Tekan Masuk.</strong> Anda akan dibawa ke halaman Home.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/masuk.webp" width="800" height="1192" alt="Halaman masuk TRENDI V2" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:49.0%" aria-label="Nomor 1: Email">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:60.5%" aria-label="Nomor 2: Password">2</button>
-            <button type="button" class="pin" data-n="3" style="left:100.0%;top:71.1%" aria-label="Nomor 3: Verifikasi keamanan">3</button>
-            <button type="button" class="pin" data-n="4" style="left:100.0%;top:81.9%" aria-label="Nomor 4: Tekan Masuk">4</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
+      <div class="stage"><div class="phone">
+            <figure class="screen on" style="aspect-ratio:409/560"><img src="img/daftar.webp" width="800" height="1713" alt="Daftar berkas yang perlu disiapkan" loading="lazy" style="top:0.00%"><i class="spot" style="left:5.87%;top:33.93%;width:88.51%;height:25.00%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/daftar.webp" width="800" height="1713" alt="Formulir pendaftaran" loading="lazy" style="top:-53.93%"><i class="spot" style="left:5.87%;top:33.21%;width:88.51%;height:33.57%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/masuk.webp" width="800" height="1713" alt="Halaman masuk" loading="lazy" style="top:-40.89%"><i class="spot" style="left:5.38%;top:24.82%;width:89.73%;height:50.36%"></i></figure>
+      </div></div>
+    </section>
+    <section class="chapter wrap" id="pilih">
+      <div class="words">
+        <header><h2><b>2</b>Pilih barang</h2><p>Harga yang tampil sudah sesuai untuk toko Anda.</p></header>
+        <ol>
+          <li class="step on">
+            <h3>Buka menu Produk</h3>
+            <p>Menunya ada di bagian bawah layar.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/home.webp" width="800" height="1713" alt="Menu Produk di bagian bawah halaman Home" loading="lazy" style="top:-191.92%"><i class="spot" style="left:22.00%;top:84.41%;width:16.63%;height:15.67%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Cari barangnya</h3>
+            <p>Tulis nama barang, lalu tekan Cari. Bisa juga pilih kategori di sebelah kiri.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/produk.webp" width="800" height="1713" alt="Kolom pencarian produk" loading="lazy" style="top:-10.33%"><i class="spot" style="left:2.93%;top:43.00%;width:94.87%;height:14.00%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Pilih varian dan jumlah</h3>
+            <p>Tekan salah satu barang, lalu pilih warnanya. Tekan + untuk menambah jumlah.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/detail-produk.webp" width="800" height="1713" alt="Pilihan varian dan jumlah barang" loading="lazy" style="top:-120.00%"><i class="spot" style="left:5.87%;top:24.00%;width:89.00%;height:52.00%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Masukkan ke keranjang</h3>
+            <p>Ulangi untuk barang lain yang ingin dipesan.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/detail-produk.webp" width="800" height="1713" alt="Tombol Tambah ke keranjang" loading="lazy" style="top:-156.67%"><i class="spot" style="left:6.85%;top:42.33%;width:87.04%;height:15.33%"></i></figure>
+          </li>
+        </ol>
       </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#daftar"><span>Sebelumnya</span>Daftar akun</a><a class="next" href="#lupa-password"><span>Berikutnya</span>Lupa password</a></nav>
-    </article>
-    <article class="topic" id="lupa-password">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Lupa password</h2>
-      <p class="use">Untuk membuat password baru kalau Anda tidak bisa masuk. Tekan <b>Lupa password?</b> di halaman masuk.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Tulis email akun Anda.</strong> Gunakan email yang sama dengan saat mendaftar.</li>
-              <li data-n="2"><strong>Tekan Kirim tautan.</strong> Buka email Anda, lalu ikuti tautan untuk mengganti password.</li>
-            </ol>
-            <p class="note">Email belum masuk? Periksa juga folder Spam.</p>
-        </div>
-          <div class="shot">
-            <img src="img/lupa-password.webp" width="800" height="733" alt="Halaman lupa password" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:41.7%" aria-label="Nomor 1: Tulis email akun Anda">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:76.8%" aria-label="Nomor 2: Tekan Kirim tautan">2</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
+      <div class="stage"><div class="phone">
+            <figure class="screen on" style="aspect-ratio:409/560"><img src="img/home.webp" width="800" height="1713" alt="Menu Produk di bagian bawah halaman Home" loading="lazy" style="top:-56.39%"><i class="spot" style="left:22.00%;top:91.65%;width:16.63%;height:8.39%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/produk.webp" width="800" height="1713" alt="Kolom pencarian produk" loading="lazy" style="top:0.00%"><i class="spot" style="left:2.93%;top:28.57%;width:94.87%;height:7.50%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/detail-produk.webp" width="800" height="1713" alt="Pilihan varian dan jumlah barang" loading="lazy" style="top:-41.07%"><i class="spot" style="left:5.87%;top:36.07%;width:89.00%;height:27.86%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/detail-produk.webp" width="800" height="1713" alt="Tombol Tambah ke keranjang" loading="lazy" style="top:-56.39%"><i class="spot" style="left:6.85%;top:50.22%;width:87.04%;height:8.21%"></i></figure>
+      </div></div>
+    </section>
+    <section class="chapter wrap" id="pesan">
+      <div class="words">
+        <header><h2><b>3</b>Buat pesanan</h2><p>Buka menu Keranjang, lalu periksa sebentar.</p></header>
+        <ol>
+          <li class="step on">
+            <h3>Cek barangnya</h3>
+            <p>Hanya barang yang dicentang yang akan dipesan.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/keranjang.webp" width="800" height="1713" alt="Barang di dalam keranjang" loading="lazy" style="top:-33.67%"><i class="spot" style="left:3.18%;top:8.00%;width:94.38%;height:84.00%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Cek alamat kirim</h3>
+            <p>Pastikan sudah benar. Tekan Kelola alamat kalau ingin dikirim ke tempat lain.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/keranjang.webp" width="800" height="1713" alt="Kolom alamat kirim" loading="lazy" style="top:-114.33%"><i class="spot" style="left:5.87%;top:33.67%;width:89.00%;height:32.67%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Lihat total bayar</h3>
+            <p>Potongan harga dihitung otomatis. Punya kupon? Isi kodenya di atas total.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/keranjang-total.webp" width="800" height="1713" alt="Rincian harga dan total bayar" loading="lazy" style="top:-131.00%"><i class="spot" style="left:3.18%;top:5.33%;width:94.38%;height:89.33%"></i></figure>
+          </li>
+          <li class="step">
+            <h3>Tekan Pesan sekarang</h3>
+            <p>Selesai. Pesanan Anda masuk dan akan dicek admin.</p>
+            <figure class="crop" style="aspect-ratio:409/300"><img src="img/keranjang-total.webp" width="800" height="1713" alt="Tombol Pesan sekarang" loading="lazy" style="top:-190.67%"><i class="spot" style="left:5.87%;top:42.33%;width:89.00%;height:15.33%"></i></figure>
+          </li>
+        </ol>
       </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#masuk"><span>Sebelumnya</span>Masuk</a><a class="next" href="#home"><span>Berikutnya</span>Halaman Home</a></nav>
-    </article>
-    <article class="topic" id="home">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Kenali halaman Home</h2>
-      <p class="use">Halaman pertama setelah masuk. Dari sini Anda bisa membuka semua menu.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Lonceng.</strong> Membuka notifikasi.</li>
-              <li data-n="2"><strong>Keluar.</strong> Keluar dari akun. Pakai ini kalau memakai HP orang lain.</li>
-              <li data-n="3"><strong>Grade Anda.</strong> Tingkat member toko Anda. Harga yang tampil sudah sesuai grade ini.</li>
-              <li data-n="4"><strong>Poin.</strong> Jumlah poin yang Anda punya.</li>
-              <li data-n="5"><strong>Banner.</strong> Kabar promo terbaru.</li>
-              <li data-n="6"><strong>Menu cepat.</strong> Delapan jalan pintas. Artinya ada di tabel di bawah.</li>
-              <li data-n="7"><strong>Promo &amp; Diskon.</strong> Produk yang sedang dipromokan. Tekan Lihat semua untuk daftar lengkapnya.</li>
-              <li data-n="8"><strong>Menu bawah.</strong> Selalu ada di setiap halaman: Home, Produk, Keranjang, Pesanan, Profil.</li>
-            </ol>
-            <p class="note">Kalau muncul gambar program di tengah layar, tekan tanda × untuk menutupnya.</p>
-            <table><thead><tr><th scope="col">Menu cepat</th><th scope="col">Isinya</th></tr></thead><tbody><tr><th scope="row">Promo &amp; Diskon</th><td>Produk yang sedang promo</td></tr><tr><th scope="row">Poin Saya</th><td>Saldo dan riwayat poin</td></tr><tr><th scope="row">Terlaris</th><td>Produk yang paling banyak dibeli</td></tr><tr><th scope="row">Produk Baru</th><td>Produk yang baru masuk</td></tr><tr><th scope="row">Pesanan Saya</th><td>Semua pesanan Anda</td></tr><tr><th scope="row">Promo Bundling</th><td>Produk dengan promo paket</td></tr><tr><th scope="row">Wishlist</th><td>Produk yang Anda simpan</td></tr><tr><th scope="row">Pesanan Dikirim</th><td>Pesanan yang sedang dalam pengiriman</td></tr></tbody></table>
-        </div>
-          <div class="shot">
-            <img src="img/home.webp" width="800" height="1713" alt="Halaman Home member dengan menu cepat dan promo" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:71.1%;top:5.9%" aria-label="Nomor 1: Lonceng">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:5.9%" aria-label="Nomor 2: Keluar">2</button>
-            <button type="button" class="pin" data-n="3" style="left:60.4%;top:17.9%" aria-label="Nomor 3: Grade Anda">3</button>
-            <button type="button" class="pin" data-n="4" style="left:100.0%;top:14.8%" aria-label="Nomor 4: Poin">4</button>
-            <button type="button" class="pin" data-n="5" style="left:100.0%;top:29.1%" aria-label="Nomor 5: Banner">5</button>
-            <button type="button" class="pin" data-n="6" style="left:100.0%;top:48.7%" aria-label="Nomor 6: Menu cepat">6</button>
-            <button type="button" class="pin" data-n="7" style="left:100.0%;top:64.2%" aria-label="Nomor 7: Promo &amp; Diskon">7</button>
-            <button type="button" class="pin" data-n="8" style="left:20.0%;top:94.0%" aria-label="Nomor 8: Menu bawah">8</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
+      <div class="stage"><div class="phone">
+            <figure class="screen on" style="aspect-ratio:409/560"><img src="img/keranjang.webp" width="800" height="1713" alt="Barang di dalam keranjang" loading="lazy" style="top:0.00%"><i class="spot" style="left:3.18%;top:22.32%;width:94.38%;height:45.00%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/keranjang.webp" width="800" height="1713" alt="Kolom alamat kirim" loading="lazy" style="top:-38.04%"><i class="spot" style="left:5.87%;top:41.25%;width:89.00%;height:17.50%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/keranjang-total.webp" width="800" height="1713" alt="Rincian harga dan total bayar" loading="lazy" style="top:-46.96%"><i class="spot" style="left:3.18%;top:26.07%;width:94.38%;height:47.86%"></i></figure>
+            <figure class="screen" style="aspect-ratio:409/560"><img src="img/keranjang-total.webp" width="800" height="1713" alt="Tombol Pesan sekarang" loading="lazy" style="top:-56.39%"><i class="spot" style="left:5.87%;top:68.43%;width:89.00%;height:8.21%"></i></figure>
+      </div></div>
+    </section>
+    <section class="pay" id="bayar"><div class="wrap">
+      <div class="pay-head">
+        <header><h2><b>4</b>Bayar dan lacak</h2><p>Buka menu Pesanan untuk melihat statusnya. Anda cukup bertindak satu kali, yaitu saat <strong>Belum Bayar</strong>.</p></header>
+        <figure class="crop" style="aspect-ratio:409/215"><img src="img/pesanan.webp" width="800" height="740" alt="Pilihan status di halaman Pesanan saya" loading="lazy" style="top:-16.98%"><i class="spot" style="left:2.93%;top:39.77%;width:97.07%;height:20.47%"></i></figure>
       </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#lupa-password"><span>Sebelumnya</span>Lupa password</a><a class="next" href="#cari-produk"><span>Berikutnya</span>Cari produk</a></nav>
-    </article>
-    <article class="topic" id="cari-produk">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Cari produk</h2>
-      <p class="use">Tekan <b>Produk</b> di menu bawah untuk melihat semua barang.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Kolom cari.</strong> Tulis nama produk, merek, atau SKU, lalu tekan Cari.</li>
-              <li data-n="2"><strong>Filter.</strong> Menyaring dan mengurutkan produk.</li>
-              <li data-n="3"><strong>Kategori.</strong> Geser ke atas atau ke bawah, lalu tekan kategori yang dicari.</li>
-              <li data-n="4"><strong>Ikon hati.</strong> Menyimpan produk ke Wishlist.</li>
-              <li data-n="5"><strong>Harga Anda.</strong> Harga untuk toko Anda. HET di bawahnya adalah harga eceran.</li>
-            </ol>
-            <p class="note">Tulisan <b>mulai</b> berarti harganya berbeda tiap varian. Tulisan <b>Habis</b> berarti stoknya sedang kosong.</p>
-        </div>
-          <div class="shot">
-            <img src="img/produk.webp" width="800" height="1713" alt="Halaman Produk dengan kolom cari dan kategori" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:0.0%;top:20.6%" aria-label="Nomor 1: Kolom cari">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:20.6%" aria-label="Nomor 2: Filter">2</button>
-            <button type="button" class="pin" data-n="3" style="left:0.0%;top:65.1%" aria-label="Nomor 3: Kategori">3</button>
-            <button type="button" class="pin" data-n="4" style="left:58.5%;top:36.5%" aria-label="Nomor 4: Ikon hati">4</button>
-            <button type="button" class="pin" data-n="5" style="left:52.1%;top:49.4%" aria-label="Nomor 5: Harga Anda">5</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
+      <ol class="track">
+        <li><strong>Dicek Admin</strong><span>Tunggu dulu, jangan bayar.</span></li>
+        <li class=you><strong>Belum Bayar</strong><span>Giliran Anda. Bayar sesuai total pesanan.</span></li>
+        <li><strong>Menunggu Verifikasi</strong><span>Pembayaran sedang diperiksa.</span></li>
+        <li><strong>Diproses</strong><span>Barang sedang disiapkan.</span></li>
+        <li><strong>Dikirim</strong><span>Barang dalam perjalanan.</span></li>
+        <li><strong>Selesai</strong><span>Barang sudah Anda terima.</span></li>
+      </ol>
+      <p class="fine">Urutan ini untuk pembayaran CBD · Transfer. Status <b>Dikirim Sebagian</b> berarti sisa barangnya menyusul. Status <b>Refund</b> berarti dana dikembalikan.</p>
+    </div></section>
+    <section class="help wrap" id="bantuan">
+      <header><h2>Ada kendala?</h2><p>Tekan yang sesuai dengan kebutuhan Anda.</p></header>
+      <div>
+        <details name="bantuan"><summary>Saya lupa password</summary><div><p>Di halaman masuk, tekan <b>Lupa password?</b> Tulis email Anda, lalu buka tautan yang kami kirim. Kalau belum ada, cek folder Spam.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/lupa-password.webp" width="800" height="733" alt="Halaman lupa password" loading="lazy" style="top:-38.75%"><i class="spot" style="left:5.38%;top:9.58%;width:89.49%;height:80.83%"></i></figure></div></details>
+        <details name="bantuan"><summary>Saya ingin barang dikirim ke tempat lain</summary><div><p>Buka <b>Profil → Alamat saya → Tambah alamat</b>. Pilih titik di peta supaya alamatnya terisi otomatis.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/tambah-alamat.webp" width="800" height="1713" alt="Pilihan titik di peta" loading="lazy" style="top:-132.08%"><i class="spot" style="left:7.33%;top:27.50%;width:85.57%;height:45.00%"></i></figure></div></details>
+        <details name="bantuan"><summary>Bagaimana cara memakai poin?</summary><div><p>Poin adalah potongan harga, 1 poin = Rp 1. Pakai di Keranjang saat memesan. Poin bertambah setelah pesanan selesai dan lunas, juga di hari ulang tahun Anda.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/poin.webp" width="800" height="863" alt="Saldo poin" loading="lazy" style="top:-45.42%"><i class="spot" style="left:3.18%;top:21.67%;width:94.38%;height:56.67%"></i></figure></div></details>
+        <details name="bantuan"><summary>Apa itu HET?</summary><div><p>HET adalah harga eceran. Harga untuk toko Anda tertulis di atasnya.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/produk.webp" width="800" height="1713" alt="Harga dan HET pada produk" loading="lazy" style="top:-133.33%"><i class="spot" style="left:25.92%;top:41.67%;width:31.78%;height:16.67%"></i></figure></div></details>
+        <details name="bantuan"><summary>Saya mau simpan barang untuk nanti</summary><div><p>Tekan ikon hati pada barang. Semua yang disimpan ada di <b>Profil → Wishlist</b>.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/wishlist.webp" width="800" height="984" alt="Ikon hati pada barang" loading="lazy" style="top:-81.25%"><i class="spot" style="left:35.45%;top:41.25%;width:10.27%;height:17.50%"></i></figure></div></details>
+        <details name="bantuan"><summary>Saya mau ganti nama, nomor HP, atau password</summary><div><p>Buka <b>Profil → Edit profil</b> atau <b>Profil → Ubah password</b>. Untuk data toko lainnya, hubungi sales Anda.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/edit-profil.webp" width="800" height="1713" alt="Nama dan nomor HP di Edit profil" loading="lazy" style="top:-104.58%"><i class="spot" style="left:6.36%;top:22.92%;width:87.53%;height:54.17%"></i></figure></div></details>
+        <details name="bantuan"><summary>Toko saya pindah</summary><div><p>Saat berada di toko baru, buka <b>Profil → Lokasi toko</b>. Ambil lokasi dan foto toko dari depan. Tim kami akan memeriksanya.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/lokasi-toko.webp" width="800" height="1713" alt="Alasan perubahan lokasi toko" loading="lazy" style="top:-147.92%"><i class="spot" style="left:6.36%;top:31.67%;width:87.53%;height:36.67%"></i></figure></div></details>
+        <details name="bantuan"><summary>Berapa total belanja saya?</summary><div><p>Buka <b>Profil → Laporan belanja</b>, lalu pilih waktunya.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/laporan.webp" width="800" height="740" alt="Pilihan waktu laporan belanja" loading="lazy" style="top:-25.00%"><i class="spot" style="left:2.93%;top:42.08%;width:81.17%;height:15.83%"></i></figure></div></details>
+        <details name="bantuan"><summary>Saya mau memberi ulasan</summary><div><p>Bisa setelah barang diterima. Buka <b>Profil → Ulasan saya</b>.</p><figure class="crop" style="aspect-ratio:409/240"><img src="img/ulasan.webp" width="800" height="819" alt="Halaman Ulasan saya" loading="lazy" style="top:-25.00%"><i class="spot" style="left:2.93%;top:42.08%;width:65.53%;height:15.83%"></i></figure></div></details>
       </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#home"><span>Sebelumnya</span>Halaman Home</a><a class="next" href="#filter"><span>Berikutnya</span>Filter &amp; urutkan</a></nav>
-    </article>
-    <article class="topic" id="filter">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Filter dan urutkan</h2>
-      <p class="use">Untuk mempersempit daftar produk supaya barang yang dicari lebih cepat ketemu.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Urutkan.</strong> Terbaru, terlaris, harga terendah, harga tertinggi, atau nama A sampai Z.</li>
-              <li data-n="2"><strong>Stiker.</strong> Pilih label produk, misalnya Top Seller, New Product, atau Promo.</li>
-              <li data-n="3"><strong>Level produk.</strong> Pilih kelas produk, misalnya Flagship, Mid range, atau Entry.</li>
-              <li data-n="4"><strong>Tampilkan.</strong> Hanya produk promo, atau produk yang pernah Anda buka di perangkat ini.</li>
-              <li data-n="5"><strong>Terapkan.</strong> Tekan setelah selesai memilih. Reset mengembalikan semua pilihan ke awal.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/filter.webp" width="800" height="1713" alt="Jendela filter dan urutkan produk" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:18.7%" aria-label="Nomor 1: Urutkan">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:37.1%" aria-label="Nomor 2: Stiker">2</button>
-            <button type="button" class="pin" data-n="3" style="left:100.0%;top:55.5%" aria-label="Nomor 3: Level produk">3</button>
-            <button type="button" class="pin" data-n="4" style="left:100.0%;top:68.5%" aria-label="Nomor 4: Tampilkan">4</button>
-            <button type="button" class="pin" data-n="5" style="left:0.0%;top:83.9%" aria-label="Nomor 5: Terapkan">5</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#cari-produk"><span>Sebelumnya</span>Cari produk</a><a class="next" href="#detail-produk"><span>Berikutnya</span>Detail produk</a></nav>
-    </article>
-    <article class="topic" id="detail-produk">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Lihat detail produk</h2>
-      <p class="use">Tekan salah satu produk untuk melihat foto, harga, stok, dan promonya.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Foto produk.</strong> Tekan foto kecil untuk melihat gambar lainnya.</li>
-              <li data-n="2"><strong>Ikon hati.</strong> Biru berarti sudah tersimpan di Wishlist.</li>
-              <li data-n="3"><strong>Promo.</strong> Promo yang berlaku untuk barang ini dan batas waktunya.</li>
-              <li data-n="4"><strong>Pilih varian.</strong> Misalnya warna.</li>
-              <li data-n="5"><strong>Harga dan stok.</strong> Harga per barang dan ketersediaannya.</li>
-              <li data-n="6"><strong>Jumlah.</strong> Tekan − atau + untuk mengatur banyaknya barang.</li>
-              <li data-n="7"><strong>Tambah ke keranjang.</strong> Simpan dulu kalau masih ingin memilih barang lain.</li>
-              <li data-n="8"><strong>Beli sekarang.</strong> Pilih ini kalau hanya ingin memesan barang tersebut.</li>
-              <li data-n="9"><strong>Info lain.</strong> Minimal order, lama garansi, dan harga eceran.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/detail-produk.webp" width="800" height="1713" alt="Halaman detail produk dengan harga dan tombol keranjang" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:0.0%;top:14.1%" aria-label="Nomor 1: Foto produk">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:26.8%" aria-label="Nomor 2: Ikon hati">2</button>
-            <button type="button" class="pin" data-n="3" style="left:100.0%;top:42.3%" aria-label="Nomor 3: Promo">3</button>
-            <button type="button" class="pin" data-n="4" style="left:38.5%;top:54.7%" aria-label="Nomor 4: Pilih varian">4</button>
-            <button type="button" class="pin" data-n="5" style="left:45.8%;top:63.0%" aria-label="Nomor 5: Harga dan stok">5</button>
-            <button type="button" class="pin" data-n="6" style="left:100.0%;top:64.7%" aria-label="Nomor 6: Jumlah">6</button>
-            <button type="button" class="pin" data-n="7" style="left:0.0%;top:70.5%" aria-label="Nomor 7: Tambah ke keranjang">7</button>
-            <button type="button" class="pin" data-n="8" style="left:0.0%;top:76.4%" aria-label="Nomor 8: Beli sekarang">8</button>
-            <button type="button" class="pin" data-n="9" style="left:0.0%;top:83.6%" aria-label="Nomor 9: Info lain">9</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#filter"><span>Sebelumnya</span>Filter &amp; urutkan</a><a class="next" href="#wishlist"><span>Berikutnya</span>Wishlist</a></nav>
-    </article>
-    <article class="topic" id="wishlist">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Simpan ke Wishlist</h2>
-      <p class="use">Tempat menyimpan produk yang Anda suka supaya mudah dicari lagi. Buka dari <b>Profil</b> atau menu cepat di Home.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Tekan produknya.</strong> Membuka detail untuk memesan.</li>
-              <li data-n="2"><strong>Tekan ikon hati.</strong> Menghapus produk dari Wishlist.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/wishlist.webp" width="800" height="984" alt="Halaman Wishlist berisi satu produk" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:48.2%;top:77.2%" aria-label="Nomor 1: Tekan produknya">1</button>
-            <button type="button" class="pin" data-n="2" style="left:48.2%;top:62.4%" aria-label="Nomor 2: Tekan ikon hati">2</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#detail-produk"><span>Sebelumnya</span>Detail produk</a><a class="next" href="#keranjang"><span>Berikutnya</span>Periksa keranjang</a></nav>
-    </article>
-    <article class="topic" id="keranjang">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Periksa keranjang</h2>
-      <p class="use">Semua barang yang akan dipesan ada di sini. Pastikan barang dan jumlahnya sudah benar.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Centang barang.</strong> Pilih yang ingin dipesan sekarang.</li>
-              <li data-n="2"><strong>Tempat sampah.</strong> Menghapus barang dari keranjang.</li>
-              <li data-n="3"><strong>Jumlah.</strong> Tekan − atau + untuk mengubahnya.</li>
-              <li data-n="4"><strong>Rincian harga.</strong> Harga satuan, potongan grade, dan potongan promo.</li>
-              <li data-n="5"><strong>Alamat kirim.</strong> Periksa lagi sebelum memesan. Tekan Kelola alamat untuk mengatur alamat lain.</li>
-              <li data-n="6"><strong>Cara pembayaran.</strong> Sudah ditentukan untuk toko Anda, jadi tidak bisa diganti di sini.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/keranjang.webp" width="800" height="1713" alt="Halaman Keranjang berisi satu barang dan alamat kirim" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:0.0%;top:17.7%" aria-label="Nomor 1: Centang barang">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:17.7%" aria-label="Nomor 2: Tempat sampah">2</button>
-            <button type="button" class="pin" data-n="3" style="left:39.0%;top:30.4%" aria-label="Nomor 3: Jumlah">3</button>
-            <button type="button" class="pin" data-n="4" style="left:0.0%;top:37.2%" aria-label="Nomor 4: Rincian harga">4</button>
-            <button type="button" class="pin" data-n="5" style="left:100.0%;top:57.0%" aria-label="Nomor 5: Alamat kirim">5</button>
-            <button type="button" class="pin" data-n="6" style="left:100.0%;top:66.7%" aria-label="Nomor 6: Cara pembayaran">6</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#wishlist"><span>Sebelumnya</span>Wishlist</a><a class="next" href="#buat-pesanan"><span>Berikutnya</span>Buat pesanan</a></nav>
-    </article>
-    <article class="topic" id="buat-pesanan">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Buat pesanan</h2>
-      <p class="use">Geser keranjang ke bawah untuk melihat total, lalu kirim pesanan Anda.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Kode kupon.</strong> Isi kalau punya. Kalau tidak, kosongkan saja.</li>
-              <li data-n="2"><strong>Catatan untuk toko.</strong> Tulis pesan khusus kalau perlu.</li>
-              <li data-n="3"><strong>Potongan harga.</strong> Diskon grade dan promo dihitung otomatis.</li>
-              <li data-n="4"><strong>Total bayar.</strong> Jumlah yang perlu Anda bayar.</li>
-              <li data-n="5"><strong>Poin yang didapat.</strong> Masuk setelah pesanan selesai dan lunas.</li>
-              <li data-n="6"><strong>Pesan sekarang.</strong> Tekan kalau semuanya sudah benar.</li>
-            </ol>
-            <p class="note">Untuk pembayaran <b>CBD · Transfer</b>: tunggu pesanan dicek admin, baru bayar. Barang dikirim setelah pembayaran diverifikasi.</p>
-        </div>
-          <div class="shot">
-            <img src="img/keranjang-total.webp" width="800" height="1713" alt="Bagian bawah keranjang dengan total bayar dan tombol pesan" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:29.9%" aria-label="Nomor 1: Kode kupon">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:39.5%" aria-label="Nomor 2: Catatan untuk toko">2</button>
-            <button type="button" class="pin" data-n="3" style="left:0.0%;top:52.9%" aria-label="Nomor 3: Potongan harga">3</button>
-            <button type="button" class="pin" data-n="4" style="left:0.0%;top:67.1%" aria-label="Nomor 4: Total bayar">4</button>
-            <button type="button" class="pin" data-n="5" style="left:0.0%;top:72.1%" aria-label="Nomor 5: Poin yang didapat">5</button>
-            <button type="button" class="pin" data-n="6" style="left:0.0%;top:82.0%" aria-label="Nomor 6: Pesan sekarang">6</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#keranjang"><span>Sebelumnya</span>Periksa keranjang</a><a class="next" href="#pesanan"><span>Berikutnya</span>Pantau pesanan</a></nav>
-    </article>
-    <article class="topic" id="pesanan">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Pantau pesanan</h2>
-      <p class="use">Tekan <b>Pesanan</b> di menu bawah untuk melihat sampai mana pesanan Anda.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Pilihan status.</strong> Geser ke samping, lalu tekan satu status untuk menyaring pesanan.</li>
-              <li data-n="2"><strong>Daftar pesanan.</strong> Pesanan Anda muncul di sini setelah Anda memesan.</li>
-            </ol>
-            <table><thead><tr><th scope="col">Status</th><th scope="col">Artinya</th></tr></thead><tbody><tr><th scope="row">Dicek Admin</th><td>Pesanan masuk dan sedang diperiksa admin</td></tr><tr><th scope="row">Belum Bayar</th><td>Pesanan menunggu pembayaran Anda</td></tr><tr><th scope="row">Menunggu Verifikasi</th><td>Pembayaran sedang diperiksa</td></tr><tr><th scope="row">Diproses</th><td>Barang sedang disiapkan</td></tr><tr><th scope="row">Dikirim Sebagian</th><td>Sebagian barang sudah dikirim, sisanya menyusul</td></tr><tr><th scope="row">Dikirim</th><td>Barang dalam perjalanan</td></tr><tr><th scope="row">Diterima</th><td>Barang sudah sampai</td></tr><tr><th scope="row">Selesai</th><td>Pesanan sudah tuntas</td></tr><tr><th scope="row">Refund Sebagian</th><td>Dana untuk sebagian barang dikembalikan</td></tr><tr><th scope="row">Refund</th><td>Dana pesanan dikembalikan</td></tr></tbody></table>
-        </div>
-          <div class="shot">
-            <img src="img/pesanan.webp" width="800" height="740" alt="Halaman Pesanan saya dengan pilihan status" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:33.7%" aria-label="Nomor 1: Pilihan status">1</button>
-            <button type="button" class="pin" data-n="2" style="left:0.0%;top:71.1%" aria-label="Nomor 2: Daftar pesanan">2</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#buat-pesanan"><span>Sebelumnya</span>Buat pesanan</a><a class="next" href="#profil"><span>Berikutnya</span>Profil &amp; grade</a></nav>
-    </article>
-    <article class="topic" id="profil">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Profil dan grade</h2>
-      <p class="use">Tekan <b>Profil</b> di menu bawah untuk mengatur akun dan melihat keuntungan grade Anda.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Nama toko dan sales.</strong> Nama sales yang melayani toko Anda tertulis di sini.</li>
-              <li data-n="2"><strong>Poin ulang tahun.</strong> Jumlah poin dan tanggal masuknya.</li>
-              <li data-n="3"><strong>Kartu grade.</strong> Diskon dan persentase poin yang Anda dapat dari belanja.</li>
-              <li data-n="4"><strong>Menu akun.</strong> Geser ke bawah untuk melihat semuanya.</li>
-            </ol>
-            <p class="note">Keuntungan tiap toko mengikuti grade masing-masing. Tanyakan ke sales Anda untuk penjelasan lengkapnya.</p>
-        </div>
-          <div class="shot">
-            <img src="img/profil.webp" width="800" height="1713" alt="Halaman Profil dengan kartu grade Gold" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:11.8%" aria-label="Nomor 1: Nama toko dan sales">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:25.5%" aria-label="Nomor 2: Poin ulang tahun">2</button>
-            <button type="button" class="pin" data-n="3" style="left:0.0%;top:44.1%" aria-label="Nomor 3: Kartu grade">3</button>
-            <button type="button" class="pin" data-n="4" style="left:0.0%;top:79.6%" aria-label="Nomor 4: Menu akun">4</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#pesanan"><span>Sebelumnya</span>Pantau pesanan</a><a class="next" href="#poin"><span>Berikutnya</span>Poin</a></nav>
-    </article>
-    <article class="topic" id="poin">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Pakai poin</h2>
-      <p class="use">Poin adalah potongan harga. <b>1 poin = Rp 1</b>. Buka dari <b>Profil → Riwayat poin</b>.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Saldo poin.</strong> Bertambah setiap pesanan selesai dan di hari ulang tahun.</li>
-              <li data-n="2"><strong>Riwayat.</strong> Catatan poin Anda.</li>
-            </ol>
-            <p class="note">Poin dipakai di halaman Keranjang saat Anda memesan.</p>
-        </div>
-          <div class="shot">
-            <img src="img/poin.webp" width="800" height="863" alt="Halaman Riwayat poin" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:47.9%" aria-label="Nomor 1: Saldo poin">1</button>
-            <button type="button" class="pin" data-n="2" style="left:0.0%;top:90.3%" aria-label="Nomor 2: Riwayat">2</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#profil"><span>Sebelumnya</span>Profil &amp; grade</a><a class="next" href="#edit-profil"><span>Berikutnya</span>Edit profil</a></nav>
-    </article>
-    <article class="topic" id="edit-profil">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Edit profil</h2>
-      <p class="use">Untuk mengganti nama atau nomor HP. Buka dari <b>Profil → Edit profil</b>.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Email login.</strong> Tidak bisa diubah.</li>
-              <li data-n="2"><strong>Nama dan nomor HP.</strong> Bisa Anda ganti sendiri.</li>
-              <li data-n="3"><strong>Simpan.</strong> Tekan setelah selesai mengubah.</li>
-              <li data-n="4"><strong>Data toko.</strong> Terkunci karena sudah diverifikasi. Hubungi sales Anda untuk mengubahnya.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/edit-profil.webp" width="800" height="1713" alt="Halaman Edit profil" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:29.3%" aria-label="Nomor 1: Email login">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:43.5%" aria-label="Nomor 2: Nama dan nomor HP">2</button>
-            <button type="button" class="pin" data-n="3" style="left:0.0%;top:52.8%" aria-label="Nomor 3: Simpan">3</button>
-            <button type="button" class="pin" data-n="4" style="left:100.0%;top:66.0%" aria-label="Nomor 4: Data toko">4</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#poin"><span>Sebelumnya</span>Poin</a><a class="next" href="#alamat"><span>Berikutnya</span>Alamat kirim</a></nav>
-    </article>
-    <article class="topic" id="alamat">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Tambah alamat kirim</h2>
-      <p class="use">Untuk mengirim pesanan ke tempat selain toko, misalnya gudang. Buka <b>Profil → Alamat saya</b>, lalu tekan <b>Tambah alamat</b>.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Nama alamat.</strong> Contoh: Toko, Gudang, atau Rumah.</li>
-              <li data-n="2"><strong>Penerima dan telepon.</strong> Orang yang akan menerima barang.</li>
-              <li data-n="3"><strong>Titik di peta.</strong> Pilih lokasi supaya alamat terisi otomatis.</li>
-              <li data-n="4"><strong>Alamat, kota, dan kode pos.</strong> Periksa lagi hasil isiannya.</li>
-              <li data-n="5"><strong>Catatan untuk kurir.</strong> Tulis patokan, misalnya warna pagar.</li>
-              <li data-n="6"><strong>Jadikan alamat utama.</strong> Nyalakan kalau alamat ini yang paling sering dipakai, lalu tekan Simpan alamat di bagian paling bawah.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/tambah-alamat.webp" width="800" height="1713" alt="Formulir tambah alamat" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:24.8%" aria-label="Nomor 1: Nama alamat">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:36.4%" aria-label="Nomor 2: Penerima dan telepon">2</button>
-            <button type="button" class="pin" data-n="3" style="left:100.0%;top:49.8%" aria-label="Nomor 3: Titik di peta">3</button>
-            <button type="button" class="pin" data-n="4" style="left:100.0%;top:67.1%" aria-label="Nomor 4: Alamat, kota, dan kode pos">4</button>
-            <button type="button" class="pin" data-n="5" style="left:100.0%;top:86.4%" aria-label="Nomor 5: Catatan untuk kurir">5</button>
-            <button type="button" class="pin" data-n="6" style="left:78.9%;top:91.5%" aria-label="Nomor 6: Jadikan alamat utama">6</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#edit-profil"><span>Sebelumnya</span>Edit profil</a><a class="next" href="#lokasi-toko"><span>Berikutnya</span>Lokasi toko</a></nav>
-    </article>
-    <article class="topic" id="lokasi-toko">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Ubah lokasi toko</h2>
-      <p class="use">Untuk mengajukan perubahan kalau toko pindah atau titik petanya kurang tepat. Buka dari <b>Profil → Lokasi toko</b>.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Lakukan di toko.</strong> Lokasi dan foto diambil langsung dari HP Anda.</li>
-              <li data-n="2"><strong>Pilih alasannya.</strong> Toko pindah, atau titiknya kurang tepat.</li>
-              <li data-n="3"><strong>Ambil lokasi.</strong> Izinkan akses lokasi kalau HP memintanya.</li>
-              <li data-n="4"><strong>Ambil foto.</strong> Foto toko dari depan sampai papan namanya terlihat.</li>
-            </ol>
-            <p class="note">Perubahan diperiksa tim kami dulu. Untuk mengganti tujuan kirim pesanan saja, pakai menu <a href="#alamat">Alamat saya</a>.</p>
-        </div>
-          <div class="shot">
-            <img src="img/lokasi-toko.webp" width="800" height="1713" alt="Formulir perubahan lokasi toko" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:100.0%;top:40.3%" aria-label="Nomor 1: Lakukan di toko">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:54.0%" aria-label="Nomor 2: Pilih alasannya">2</button>
-            <button type="button" class="pin" data-n="3" style="left:62.4%;top:65.7%" aria-label="Nomor 3: Ambil lokasi">3</button>
-            <button type="button" class="pin" data-n="4" style="left:39.0%;top:74.8%" aria-label="Nomor 4: Ambil foto">4</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#alamat"><span>Sebelumnya</span>Alamat kirim</a><a class="next" href="#ulasan"><span>Berikutnya</span>Ulasan</a></nav>
-    </article>
-    <article class="topic" id="ulasan">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Beri ulasan</h2>
-      <p class="use">Untuk menilai barang yang sudah Anda beli. Buka dari <b>Profil → Ulasan saya</b>.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Belum diulas.</strong> Barang yang masih menunggu ulasan Anda.</li>
-              <li data-n="2"><strong>Sudah diulas.</strong> Ulasan yang pernah Anda tulis.</li>
-            </ol>
-            <p class="note">Ulasan bisa diberikan dari halaman pesanan setelah barang diterima.</p>
-        </div>
-          <div class="shot">
-            <img src="img/ulasan.webp" width="800" height="819" alt="Halaman Ulasan saya" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:0.0%;top:39.0%" aria-label="Nomor 1: Belum diulas">1</button>
-            <button type="button" class="pin" data-n="2" style="left:72.1%;top:42.8%" aria-label="Nomor 2: Sudah diulas">2</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#lokasi-toko"><span>Sebelumnya</span>Lokasi toko</a><a class="next" href="#laporan"><span>Berikutnya</span>Laporan belanja</a></nav>
-    </article>
-    <article class="topic" id="laporan">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Laporan belanja</h2>
-      <p class="use">Untuk melihat berapa banyak toko Anda berbelanja. Buka dari <b>Profil → Laporan belanja</b>.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Pilih waktu.</strong> Bulan ini, 3 bulan, 6 bulan, atau tahun ini.</li>
-              <li data-n="2"><strong>Ringkasan.</strong> Total belanja, jumlah pesanan, rata-rata, dan total hemat.</li>
-            </ol>
-            <p class="note">Angkanya termasuk ongkir. Pesanan yang dibatalkan tidak dihitung.</p>
-        </div>
-          <div class="shot">
-            <img src="img/laporan.webp" width="800" height="740" alt="Halaman Laporan belanja" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:87.7%;top:47.4%" aria-label="Nomor 1: Pilih waktu">1</button>
-            <button type="button" class="pin" data-n="2" style="left:100.0%;top:72.7%" aria-label="Nomor 2: Ringkasan">2</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#ulasan"><span>Sebelumnya</span>Ulasan</a><a class="next" href="#ubah-password"><span>Berikutnya</span>Ubah password</a></nav>
-    </article>
-    <article class="topic" id="ubah-password">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Ubah password</h2>
-      <p class="use">Untuk mengganti password saat Anda masih bisa masuk. Buka dari <b>Profil → Ubah password</b>.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Password lama.</strong> Password yang dipakai sekarang.</li>
-              <li data-n="2"><strong>Password baru.</strong> Tulis dua kali dengan isi yang sama. Minimal 8 karakter, berisi huruf dan angka.</li>
-              <li data-n="3"><strong>Ganti password.</strong> Tekan untuk menyimpan.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/ubah-password.webp" width="800" height="863" alt="Halaman Ubah password" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:0.0%;top:49.2%" aria-label="Nomor 1: Password lama">1</button>
-            <button type="button" class="pin" data-n="2" style="left:0.0%;top:75.0%" aria-label="Nomor 2: Password baru">2</button>
-            <button type="button" class="pin" data-n="3" style="left:0.0%;top:95.7%" aria-label="Nomor 3: Ganti password">3</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#laporan"><span>Sebelumnya</span>Laporan belanja</a><a class="next" href="#notifikasi"><span>Berikutnya</span>Notifikasi</a></nav>
-    </article>
-    <article class="topic" id="notifikasi">
-      <a class="back" href="#semua">Semua panduan</a>
-      <h2 tabindex="-1">Notifikasi</h2>
-      <p class="use">Kumpulan pemberitahuan untuk akun Anda. Tekan ikon lonceng di kanan atas.</p>
-      <div class="topic-body">
-        <div class="topic-text">
-            <ol class="points">
-              <li data-n="1"><strong>Ikon lonceng.</strong> Ada di setiap halaman.</li>
-              <li data-n="2"><strong>Daftar notifikasi.</strong> Menampilkan pemberitahuan 30 hari terakhir.</li>
-            </ol>
-        </div>
-          <div class="shot">
-            <img src="img/notifikasi.webp" width="800" height="692" alt="Halaman Notifikasi" loading="lazy">
-            <button type="button" class="pin" data-n="1" style="left:71.1%;top:15.2%" aria-label="Nomor 1: Ikon lonceng">1</button>
-            <button type="button" class="pin" data-n="2" style="left:0.0%;top:69.0%" aria-label="Nomor 2: Daftar notifikasi">2</button>
-            <p class="cap" aria-live="polite" hidden></p>
-          </div>
-      </div>
-      <nav class="pager" aria-label="Panduan lain"><a href="#ubah-password"><span>Sebelumnya</span>Ubah password</a><a class="next" href="#tanya-jawab"><span>Berikutnya</span>Tanya jawab</a></nav>
-    </article>
-    </div>
+    </section>
   </main>
   <footer><div class="wrap">
-    <p><strong>Masih bingung?</strong> Hubungi sales Anda. Namanya tertulis di halaman Profil.</p>
-    <p>Gambar hanya contoh. Harga dan isi akun Anda bisa berbeda.</p>
+    <div><h2>Siap belanja?</h2><p>Kalau masih bingung, hubungi sales Anda. Namanya tertulis di menu Profil.</p></div>
+    <a class="btn light" href="https://www.trendi.co.id/member">Buka aplikasi</a>
+    <small>Gambar hanya contoh. Harga dan isi akun Anda bisa berbeda.</small>
   </div></footer>
   <script src="main.js"></script>
 </body>
